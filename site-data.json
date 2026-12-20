@@ -1265,9 +1265,93 @@
       "slug": "2022-hessah-gardens",
       "display_category": "Commercials / Advertising",
       "category_ar": "إعلانات وحملات",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2022-hessah-gardens/03.webp",
+      "images": [
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/01.webp",
+          "source": "hessa_4K_Full_1.mp4 · 31.500s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/02.webp",
+          "source": "hessa_4K_Full_1.mp4 · 2.458s"
+        },
+        {
+          "kind": "hero",
+          "path": "assets/projects/2022-hessah-gardens/03.webp",
+          "source": "hessa_4K_Full_1.mp4 · 19.333s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/04.webp",
+          "source": "hessa_4K_Full_1.mp4 · 0.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/05.webp",
+          "source": "hessa_4K_Full_1.mp4 · 13.500s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/06.webp",
+          "source": "hessa_4K_Full_1.mp4 · 24.542s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/07.webp",
+          "source": "hessa_4K_Full_1.mp4 · 39.083s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/08.webp",
+          "source": "hessa_4K_Full_1.mp4 · 45.542s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/09.webp",
+          "source": "hessa_4K_Full_1.mp4 · 51.333s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/10.webp",
+          "source": "hessa_4K_Full_1.mp4 · 55.167s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/11.webp",
+          "source": "hessa_4K_Full_1.mp4 · 63.792s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-hessah-gardens/12.webp",
+          "source": "hessa_4K_Full_1.mp4 · 70.583s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2022-hessah-gardens/film.part00",
+        "assets/projects/2022-hessah-gardens/film.part01",
+        "assets/projects/2022-hessah-gardens/film.part02",
+        "assets/projects/2022-hessah-gardens/film.part03",
+        "assets/projects/2022-hessah-gardens/film.part04",
+        "assets/projects/2022-hessah-gardens/film.part05",
+        "assets/projects/2022-hessah-gardens/film.part06",
+        "assets/projects/2022-hessah-gardens/film.part07",
+        "assets/projects/2022-hessah-gardens/film.part08",
+        "assets/projects/2022-hessah-gardens/film.part09",
+        "assets/projects/2022-hessah-gardens/film.part10",
+        "assets/projects/2022-hessah-gardens/film.part11",
+        "assets/projects/2022-hessah-gardens/film.part12",
+        "assets/projects/2022-hessah-gardens/film.part13",
+        "assets/projects/2022-hessah-gardens/film.part14",
+        "assets/projects/2022-hessah-gardens/film.part15",
+        "assets/projects/2022-hessah-gardens/film.part16",
+        "assets/projects/2022-hessah-gardens/film.part17",
+        "assets/projects/2022-hessah-gardens/film.part18",
+        "assets/projects/2022-hessah-gardens/film.part19",
+        "assets/projects/2022-hessah-gardens/film.part20"
+      ]
     },
     {
       "year": "2022",
