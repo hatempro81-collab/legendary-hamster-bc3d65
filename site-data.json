@@ -726,9 +726,103 @@
       "slug": "2022-porsche-women-s-day",
       "display_category": "Commercials / Advertising",
       "category_ar": "إعلانات وحملات",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2022-porsche-women-s-day/11.5.webp",
+      "images": [
+        {
+          "kind": "hero",
+          "path": "assets/projects/2022-porsche-women-s-day/11.5.webp",
+          "source": "Porsche Women’s Day 2022 · 11.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/0.5.webp",
+          "source": "Porsche Women’s Day 2022 · 0.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/4.5.webp",
+          "source": "Porsche Women’s Day 2022 · 4.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/14.5.webp",
+          "source": "Porsche Women’s Day 2022 · 14.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/18.5.webp",
+          "source": "Porsche Women’s Day 2022 · 18.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/23.5.webp",
+          "source": "Porsche Women’s Day 2022 · 23.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/27.5.webp",
+          "source": "Porsche Women’s Day 2022 · 27.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/32.5.webp",
+          "source": "Porsche Women’s Day 2022 · 32.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/38.5.webp",
+          "source": "Porsche Women’s Day 2022 · 38.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/45.5.webp",
+          "source": "Porsche Women’s Day 2022 · 45.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/49.5.webp",
+          "source": "Porsche Women’s Day 2022 · 49.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/select-01.webp",
+          "source": "Screenshot 2026-12-20 at 3.47.12 PM.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/select-02.webp",
+          "source": "Screenshot 2026-12-20 at 3.46.18 PM.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/select-03.webp",
+          "source": "Screenshot 2026-12-20 at 3.46.08 PM.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/select-04.webp",
+          "source": "Screenshot 2026-12-20 at 3.45.50 PM.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/select-05.webp",
+          "source": "Screenshot 2026-12-20 at 3.45.05 PM.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-porsche-women-s-day/select-06.webp",
+          "source": "Screenshot 2026-12-20 at 3.44.51 PM.webp"
+        }
+      ],
+      "frame_count": 17,
+      "parts": [
+        "assets/projects/2022-porsche-women-s-day/film.part0",
+        "assets/projects/2022-porsche-women-s-day/film.part1",
+        "assets/projects/2022-porsche-women-s-day/film.part2",
+        "assets/projects/2022-porsche-women-s-day/film.part3",
+        "assets/projects/2022-porsche-women-s-day/film.part4",
+        "assets/projects/2022-porsche-women-s-day/film.part5"
+      ]
     },
     {
       "year": "2023",
