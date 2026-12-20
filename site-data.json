@@ -1449,9 +1449,105 @@
       "slug": "2017-ooredoo",
       "display_category": "Music Videos",
       "category_ar": "كليبات موسيقية",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2017-ooredoo/06.webp",
+      "images": [
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/01.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 71.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/02.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 10.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/03.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 85.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/04.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 2.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/05.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 14.480s"
+        },
+        {
+          "kind": "hero",
+          "path": "assets/projects/2017-ooredoo/06.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 27.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/07.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 36.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/08.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 48.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/09.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 52.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/10.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 64.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/11.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 74.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-ooredoo/12.webp",
+          "source": "اعلان اطلع من بيتك و#شجع.mp4 · 79.480s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2017-ooredoo/film.part00",
+        "assets/projects/2017-ooredoo/film.part01",
+        "assets/projects/2017-ooredoo/film.part02",
+        "assets/projects/2017-ooredoo/film.part03",
+        "assets/projects/2017-ooredoo/film.part04",
+        "assets/projects/2017-ooredoo/film.part05",
+        "assets/projects/2017-ooredoo/film.part06",
+        "assets/projects/2017-ooredoo/film.part07",
+        "assets/projects/2017-ooredoo/film.part08",
+        "assets/projects/2017-ooredoo/film.part09",
+        "assets/projects/2017-ooredoo/film.part10",
+        "assets/projects/2017-ooredoo/film.part11",
+        "assets/projects/2017-ooredoo/film.part12",
+        "assets/projects/2017-ooredoo/film.part13",
+        "assets/projects/2017-ooredoo/film.part14",
+        "assets/projects/2017-ooredoo/film.part15",
+        "assets/projects/2017-ooredoo/film.part16",
+        "assets/projects/2017-ooredoo/film.part17",
+        "assets/projects/2017-ooredoo/film.part18",
+        "assets/projects/2017-ooredoo/film.part19",
+        "assets/projects/2017-ooredoo/film.part20",
+        "assets/projects/2017-ooredoo/film.part21",
+        "assets/projects/2017-ooredoo/film.part22",
+        "assets/projects/2017-ooredoo/film.part23",
+        "assets/projects/2017-ooredoo/film.part24",
+        "assets/projects/2017-ooredoo/film.part25",
+        "assets/projects/2017-ooredoo/film.part26",
+        "assets/projects/2017-ooredoo/film.part27",
+        "assets/projects/2017-ooredoo/film.part28",
+        "assets/projects/2017-ooredoo/film.part29",
+        "assets/projects/2017-ooredoo/film.part30",
+        "assets/projects/2017-ooredoo/film.part31",
+        "assets/projects/2017-ooredoo/film.part32"
+      ]
     },
     {
       "year": "2023",
