@@ -354,9 +354,90 @@
       "slug": "2022-maqamat",
       "display_category": "TV Shows / Programs",
       "category_ar": "برامج تلفزيونية",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2022-maqamat/03.webp",
+      "images": [
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/01.webp",
+          "source": "promo maqamat.mp4 · 7.680s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/02.webp",
+          "source": "promo maqamat.mp4 · 46.080s"
+        },
+        {
+          "kind": "hero",
+          "path": "assets/projects/2022-maqamat/03.webp",
+          "source": "promo maqamat.mp4 · 33.600s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/04.webp",
+          "source": "promo maqamat.mp4 · 18.720s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/05.webp",
+          "source": "promo maqamat.mp4 · 5.760s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/06.webp",
+          "source": "promo maqamat.mp4 · 21.120s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/07.webp",
+          "source": "promo maqamat.mp4 · 22.080s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/08.webp",
+          "source": "promo maqamat.mp4 · 24.960s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/09.webp",
+          "source": "promo maqamat.mp4 · 40.800s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/10.webp",
+          "source": "promo maqamat.mp4 · 52.800s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/11.webp",
+          "source": "promo maqamat.mp4 · 48.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2022-maqamat/12.webp",
+          "source": "promo maqamat.mp4 · 57.120s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2022-maqamat/film.part00",
+        "assets/projects/2022-maqamat/film.part01",
+        "assets/projects/2022-maqamat/film.part02",
+        "assets/projects/2022-maqamat/film.part03",
+        "assets/projects/2022-maqamat/film.part04",
+        "assets/projects/2022-maqamat/film.part05",
+        "assets/projects/2022-maqamat/film.part06",
+        "assets/projects/2022-maqamat/film.part07",
+        "assets/projects/2022-maqamat/film.part08",
+        "assets/projects/2022-maqamat/film.part09",
+        "assets/projects/2022-maqamat/film.part10",
+        "assets/projects/2022-maqamat/film.part11",
+        "assets/projects/2022-maqamat/film.part12",
+        "assets/projects/2022-maqamat/film.part13",
+        "assets/projects/2022-maqamat/film.part14",
+        "assets/projects/2022-maqamat/film.part15",
+        "assets/projects/2022-maqamat/film.part16",
+        "assets/projects/2022-maqamat/film.part17"
+      ]
     },
     {
       "year": "2024",
