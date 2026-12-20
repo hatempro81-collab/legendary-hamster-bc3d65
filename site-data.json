@@ -828,9 +828,98 @@
       "slug": "2023-toyota-women-s-day",
       "display_category": "Commercials / Advertising",
       "category_ar": "إعلانات وحملات",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2023-toyota-women-s-day/01.webp",
+      "images": [
+        {
+          "kind": "hero",
+          "path": "assets/projects/2023-toyota-women-s-day/01.webp",
+          "source": "Toyota_HD_FULL.mp4 · 51.36s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/02.webp",
+          "source": "Toyota_HD_FULL.mp4 · 2.2s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/03.webp",
+          "source": "Toyota_HD_FULL.mp4 · 4.72s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/04.webp",
+          "source": "Toyota_HD_FULL.mp4 · 6.64s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/05.webp",
+          "source": "Toyota_HD_FULL.mp4 · 14.2s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/06.webp",
+          "source": "Toyota_HD_FULL.mp4 · 16.4s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/07.webp",
+          "source": "Toyota_HD_FULL.mp4 · 21.7s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/08.webp",
+          "source": "Toyota_HD_FULL.mp4 · 33.5s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/09.webp",
+          "source": "Toyota_HD_FULL.mp4 · 39.1s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/10.webp",
+          "source": "Toyota_HD_FULL.mp4 · 40.32s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/11.webp",
+          "source": "Toyota_HD_FULL.mp4 · 43.4s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-toyota-women-s-day/12.webp",
+          "source": "Toyota_HD_FULL.mp4 · 52.68s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2023-toyota-women-s-day/clip.part00",
+        "assets/projects/2023-toyota-women-s-day/clip.part01",
+        "assets/projects/2023-toyota-women-s-day/clip.part02",
+        "assets/projects/2023-toyota-women-s-day/clip.part03",
+        "assets/projects/2023-toyota-women-s-day/clip.part04",
+        "assets/projects/2023-toyota-women-s-day/clip.part05",
+        "assets/projects/2023-toyota-women-s-day/clip.part06",
+        "assets/projects/2023-toyota-women-s-day/clip.part07",
+        "assets/projects/2023-toyota-women-s-day/clip.part08",
+        "assets/projects/2023-toyota-women-s-day/clip.part09",
+        "assets/projects/2023-toyota-women-s-day/clip.part10",
+        "assets/projects/2023-toyota-women-s-day/clip.part11",
+        "assets/projects/2023-toyota-women-s-day/clip.part12",
+        "assets/projects/2023-toyota-women-s-day/clip.part13",
+        "assets/projects/2023-toyota-women-s-day/clip.part14",
+        "assets/projects/2023-toyota-women-s-day/clip.part15",
+        "assets/projects/2023-toyota-women-s-day/clip.part16",
+        "assets/projects/2023-toyota-women-s-day/clip.part17",
+        "assets/projects/2023-toyota-women-s-day/clip.part18",
+        "assets/projects/2023-toyota-women-s-day/clip.part19",
+        "assets/projects/2023-toyota-women-s-day/clip.part20",
+        "assets/projects/2023-toyota-women-s-day/clip.part21",
+        "assets/projects/2023-toyota-women-s-day/clip.part22",
+        "assets/projects/2023-toyota-women-s-day/clip.part23",
+        "assets/projects/2023-toyota-women-s-day/clip.part24",
+        "assets/projects/2023-toyota-women-s-day/clip.part25"
+      ]
     },
     {
       "year": "2018",
