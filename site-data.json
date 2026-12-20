@@ -1076,9 +1076,87 @@
       "slug": "2021-sunkist",
       "display_category": "Commercials / Advertising",
       "category_ar": "إعلانات وحملات",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2021-sunkist/01.webp",
+      "images": [
+        {
+          "kind": "hero",
+          "path": "assets/projects/2021-sunkist/01.webp",
+          "source": "sankist long version 80s.mp4 · 33.24s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/02.webp",
+          "source": "sankist long version 80s.mp4 · 12.24s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/03.webp",
+          "source": "sankist long version 80s.mp4 · 48.76s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/04.webp",
+          "source": "sankist long version 80s.mp4 · 1.24s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/05.webp",
+          "source": "sankist long version 80s.mp4 · 14.72s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/06.webp",
+          "source": "sankist long version 80s.mp4 · 21.76s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/07.webp",
+          "source": "sankist long version 80s.mp4 · 24.24s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/08.webp",
+          "source": "sankist long version 80s.mp4 · 25.24s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/09.webp",
+          "source": "sankist long version 80s.mp4 · 28.24s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/10.webp",
+          "source": "sankist long version 80s.mp4 · 37.76s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/11.webp",
+          "source": "sankist long version 80s.mp4 · 40.76s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sunkist/12.webp",
+          "source": "sankist long version 80s.mp4 · 44.24s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2021-sunkist/film.part00",
+        "assets/projects/2021-sunkist/film.part01",
+        "assets/projects/2021-sunkist/film.part02",
+        "assets/projects/2021-sunkist/film.part03",
+        "assets/projects/2021-sunkist/film.part04",
+        "assets/projects/2021-sunkist/film.part05",
+        "assets/projects/2021-sunkist/film.part06",
+        "assets/projects/2021-sunkist/film.part07",
+        "assets/projects/2021-sunkist/film.part08",
+        "assets/projects/2021-sunkist/film.part09",
+        "assets/projects/2021-sunkist/film.part10",
+        "assets/projects/2021-sunkist/film.part11",
+        "assets/projects/2021-sunkist/film.part12",
+        "assets/projects/2021-sunkist/film.part13",
+        "assets/projects/2021-sunkist/film.part14"
+      ]
     },
     {
       "year": "2021",
