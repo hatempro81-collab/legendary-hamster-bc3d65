@@ -686,7 +686,10 @@
       if (p.track_release) {
         const line = document.createElement('p');
         const date = new Intl.DateTimeFormat('en-GB', {dateStyle:'long',timeZone:'UTC'}).format(new Date(p.track_release));
-        line.textContent = 'Single released ' + date + ' · ' + p.runtime;
+        const released = document.createElement('time');
+        released.dateTime = p.track_release;
+        released.textContent = date;
+        line.append('Single released ', released, ' · ' + p.runtime);
         const credits = document.createElement('p');
         credits.dir = 'rtl';
         credits.lang = 'ar';
