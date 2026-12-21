@@ -1946,6 +1946,165 @@
       ]
     },
     {
+      "year": "2021",
+      "project_ar": "صلوا عليه وسلموا",
+      "project_en": "Sallu Alaih Wa Sallimu",
+      "category": "Music Videos",
+      "type": "Music Video",
+      "role": "Director / Executive Producer",
+      "platform_client": "Mishary Rashid Alafasy",
+      "prize": "",
+      "folder_path": "60_Music_Videos/2021_Sallu_Alaih",
+      "slug": "2021-sallu-alaih",
+      "display_category": "Music Videos",
+      "category_ar": "كليبات موسيقية",
+      "hero": "assets/projects/2021-sallu-alaih/01.webp",
+      "images": [
+        {
+          "kind": "hero",
+          "path": "assets/projects/2021-sallu-alaih/01.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 171.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/02.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 13.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/03.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 22.600s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/04.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 49.880s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/05.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 44.160s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/06.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 110.200s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/07.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 137.800s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/08.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 155.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/09.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 179.360s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/10.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 199.400s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/11.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 221.040s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2021-sallu-alaih/12.webp",
+          "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 225.600s"
+        }
+      ],
+      "frame_count": 12,
+      "track_release": "2021-12-10",
+      "runtime": "4:06",
+      "credits_ar": "أداء وألحان ومكس مشاري راشد العفاسي · كلمات د. عائض القرني · توزيع د. عدنان عبدالله · تنفيذ داش · إخراج ومنتج منفذ حاتم حسام الدين",
+      "parts": [
+        "assets/projects/2021-sallu-alaih/film.part00",
+        "assets/projects/2021-sallu-alaih/film.part01",
+        "assets/projects/2021-sallu-alaih/film.part02",
+        "assets/projects/2021-sallu-alaih/film.part03",
+        "assets/projects/2021-sallu-alaih/film.part04",
+        "assets/projects/2021-sallu-alaih/film.part05",
+        "assets/projects/2021-sallu-alaih/film.part06",
+        "assets/projects/2021-sallu-alaih/film.part07",
+        "assets/projects/2021-sallu-alaih/film.part08",
+        "assets/projects/2021-sallu-alaih/film.part09",
+        "assets/projects/2021-sallu-alaih/film.part10",
+        "assets/projects/2021-sallu-alaih/film.part11",
+        "assets/projects/2021-sallu-alaih/film.part12",
+        "assets/projects/2021-sallu-alaih/film.part13",
+        "assets/projects/2021-sallu-alaih/film.part14",
+        "assets/projects/2021-sallu-alaih/film.part15",
+        "assets/projects/2021-sallu-alaih/film.part16",
+        "assets/projects/2021-sallu-alaih/film.part17",
+        "assets/projects/2021-sallu-alaih/film.part18",
+        "assets/projects/2021-sallu-alaih/film.part19",
+        "assets/projects/2021-sallu-alaih/film.part20",
+        "assets/projects/2021-sallu-alaih/film.part21",
+        "assets/projects/2021-sallu-alaih/film.part22",
+        "assets/projects/2021-sallu-alaih/film.part23",
+        "assets/projects/2021-sallu-alaih/film.part24",
+        "assets/projects/2021-sallu-alaih/film.part25",
+        "assets/projects/2021-sallu-alaih/film.part26",
+        "assets/projects/2021-sallu-alaih/film.part27",
+        "assets/projects/2021-sallu-alaih/film.part28",
+        "assets/projects/2021-sallu-alaih/film.part29",
+        "assets/projects/2021-sallu-alaih/film.part30",
+        "assets/projects/2021-sallu-alaih/film.part31",
+        "assets/projects/2021-sallu-alaih/film.part32",
+        "assets/projects/2021-sallu-alaih/film.part33",
+        "assets/projects/2021-sallu-alaih/film.part34",
+        "assets/projects/2021-sallu-alaih/film.part35",
+        "assets/projects/2021-sallu-alaih/film.part36",
+        "assets/projects/2021-sallu-alaih/film.part37",
+        "assets/projects/2021-sallu-alaih/film.part38",
+        "assets/projects/2021-sallu-alaih/film.part39",
+        "assets/projects/2021-sallu-alaih/film.part40",
+        "assets/projects/2021-sallu-alaih/film.part41",
+        "assets/projects/2021-sallu-alaih/film.part42",
+        "assets/projects/2021-sallu-alaih/film.part43",
+        "assets/projects/2021-sallu-alaih/film.part44",
+        "assets/projects/2021-sallu-alaih/film.part45",
+        "assets/projects/2021-sallu-alaih/film.part46",
+        "assets/projects/2021-sallu-alaih/film.part47",
+        "assets/projects/2021-sallu-alaih/film.part48",
+        "assets/projects/2021-sallu-alaih/film.part49",
+        "assets/projects/2021-sallu-alaih/film.part50",
+        "assets/projects/2021-sallu-alaih/film.part51",
+        "assets/projects/2021-sallu-alaih/film.part52",
+        "assets/projects/2021-sallu-alaih/film.part53",
+        "assets/projects/2021-sallu-alaih/film.part54",
+        "assets/projects/2021-sallu-alaih/film.part55",
+        "assets/projects/2021-sallu-alaih/film.part56",
+        "assets/projects/2021-sallu-alaih/film.part57",
+        "assets/projects/2021-sallu-alaih/film.part58",
+        "assets/projects/2021-sallu-alaih/film.part59",
+        "assets/projects/2021-sallu-alaih/film.part60",
+        "assets/projects/2021-sallu-alaih/film.part61",
+        "assets/projects/2021-sallu-alaih/film.part62",
+        "assets/projects/2021-sallu-alaih/film.part63",
+        "assets/projects/2021-sallu-alaih/film.part64",
+        "assets/projects/2021-sallu-alaih/film.part65",
+        "assets/projects/2021-sallu-alaih/film.part66",
+        "assets/projects/2021-sallu-alaih/film.part67",
+        "assets/projects/2021-sallu-alaih/film.part68",
+        "assets/projects/2021-sallu-alaih/film.part69",
+        "assets/projects/2021-sallu-alaih/film.part70",
+        "assets/projects/2021-sallu-alaih/film.part71",
+        "assets/projects/2021-sallu-alaih/film.part72",
+        "assets/projects/2021-sallu-alaih/film.part73",
+        "assets/projects/2021-sallu-alaih/film.part74",
+        "assets/projects/2021-sallu-alaih/film.part75"
+      ]
+    },
+    {
       "year": "2022",
       "project_ar": "Weyay Bank",
       "project_en": "Weyay Bank",
