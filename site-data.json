@@ -175,7 +175,7 @@
       "category": "Series / Drama",
       "type": "Series",
       "role": "Executive Producer",
-      "platform_client": "OSN",
+      "platform_client": "OSN+",
       "prize": "",
       "folder_path": "20_Series_Drama/2025_Al_Fashionista",
       "slug": "2025-al-fashionista",
@@ -461,6 +461,133 @@
         }
       ],
       "frame_count": 1
+    },
+    {
+      "year": "2017",
+      "project_ar": "الجسور",
+      "project_en": "Bridges",
+      "category": "Documentary / Docudrama",
+      "type": "Documentary Film",
+      "role": "Director",
+      "platform_client": "Kuwait Industries Union · KIU EXPO 2017",
+      "prize": "",
+      "folder_path": "40_Documentary_Docudrama/2017_Al_Jusoor",
+      "slug": "2017-al-jusoor",
+      "display_category": "Documentary / Docudrama",
+      "category_ar": "وثائقي ودوكيودراما",
+      "hero": "assets/projects/2017-al-jusoor/03.webp",
+      "images": [
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/01.webp",
+          "source": "Trailer Final.mp4 · 44.720s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/02.webp",
+          "source": "Trailer Final.mp4 · 23.640s"
+        },
+        {
+          "kind": "hero",
+          "path": "assets/projects/2017-al-jusoor/03.webp",
+          "source": "Trailer Final.mp4 · 54.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/04.webp",
+          "source": "Trailer Final.mp4 · 0.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/05.webp",
+          "source": "Trailer Final.mp4 · 1.760s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/06.webp",
+          "source": "Trailer Final.mp4 · 7.800s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/07.webp",
+          "source": "Trailer Final.mp4 · 13.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/08.webp",
+          "source": "Trailer Final.mp4 · 15.600s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/09.webp",
+          "source": "Trailer Final.mp4 · 28.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/10.webp",
+          "source": "Trailer Final.mp4 · 38.360s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/11.webp",
+          "source": "Trailer Final.mp4 · 41.840s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-al-jusoor/12.webp",
+          "source": "Trailer Final.mp4 · 49.960s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2017-al-jusoor/film.part00",
+        "assets/projects/2017-al-jusoor/film.part01",
+        "assets/projects/2017-al-jusoor/film.part02",
+        "assets/projects/2017-al-jusoor/film.part03",
+        "assets/projects/2017-al-jusoor/film.part04",
+        "assets/projects/2017-al-jusoor/film.part05",
+        "assets/projects/2017-al-jusoor/film.part06",
+        "assets/projects/2017-al-jusoor/film.part07",
+        "assets/projects/2017-al-jusoor/film.part08",
+        "assets/projects/2017-al-jusoor/film.part09",
+        "assets/projects/2017-al-jusoor/film.part10",
+        "assets/projects/2017-al-jusoor/film.part11",
+        "assets/projects/2017-al-jusoor/film.part12",
+        "assets/projects/2017-al-jusoor/film.part13",
+        "assets/projects/2017-al-jusoor/film.part14",
+        "assets/projects/2017-al-jusoor/film.part15",
+        "assets/projects/2017-al-jusoor/film.part16",
+        "assets/projects/2017-al-jusoor/film.part17",
+        "assets/projects/2017-al-jusoor/film.part18",
+        "assets/projects/2017-al-jusoor/film.part19",
+        "assets/projects/2017-al-jusoor/film.part20",
+        "assets/projects/2017-al-jusoor/film.part21",
+        "assets/projects/2017-al-jusoor/film.part22",
+        "assets/projects/2017-al-jusoor/film.part23",
+        "assets/projects/2017-al-jusoor/film.part24",
+        "assets/projects/2017-al-jusoor/film.part25",
+        "assets/projects/2017-al-jusoor/film.part26",
+        "assets/projects/2017-al-jusoor/film.part27",
+        "assets/projects/2017-al-jusoor/film.part28",
+        "assets/projects/2017-al-jusoor/film.part29",
+        "assets/projects/2017-al-jusoor/film.part30",
+        "assets/projects/2017-al-jusoor/film.part31",
+        "assets/projects/2017-al-jusoor/film.part32",
+        "assets/projects/2017-al-jusoor/film.part33",
+        "assets/projects/2017-al-jusoor/film.part34",
+        "assets/projects/2017-al-jusoor/film.part35",
+        "assets/projects/2017-al-jusoor/film.part36",
+        "assets/projects/2017-al-jusoor/film.part37",
+        "assets/projects/2017-al-jusoor/film.part38",
+        "assets/projects/2017-al-jusoor/film.part39",
+        "assets/projects/2017-al-jusoor/film.part40",
+        "assets/projects/2017-al-jusoor/film.part41",
+        "assets/projects/2017-al-jusoor/film.part42",
+        "assets/projects/2017-al-jusoor/film.part43",
+        "assets/projects/2017-al-jusoor/film.part44",
+        "assets/projects/2017-al-jusoor/film.part45",
+        "assets/projects/2017-al-jusoor/film.part46"
+      ]
     },
     {
       "year": "2014",
