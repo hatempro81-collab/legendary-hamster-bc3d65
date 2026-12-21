@@ -314,6 +314,106 @@
       "frame_count": 1
     },
     {
+      "year": "2025",
+      "project_ar": "أذان تلفزيون الكويت الرسمي",
+      "project_en": "Kuwait TV Official Adhan",
+      "category": "TV Shows / Programs",
+      "type": "Adhan",
+      "role": "Director / Executive Producer",
+      "platform_client": "KTV",
+      "prize": "",
+      "folder_path": "30_TV_Shows_Programs/2025_KTV_Adhan",
+      "slug": "2025-ktv-adhan",
+      "display_category": "TV Shows / Programs",
+      "category_ar": "برامج تلفزيونية",
+      "hero": "assets/projects/2025-ktv-adhan/01.webp",
+      "images": [
+        {
+          "kind": "hero",
+          "path": "assets/projects/2025-ktv-adhan/01.webp",
+          "source": "المغرب 04_1.mp4 · 0.800s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/02.webp",
+          "source": "المغرب 04_1.mp4 · 89.760s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/03.webp",
+          "source": "المغرب 04_1.mp4 · 127.040s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/04.webp",
+          "source": "المغرب 04_1.mp4 · 20.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/05.webp",
+          "source": "المغرب 04_1.mp4 · 31.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/06.webp",
+          "source": "المغرب 04_1.mp4 · 45.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/07.webp",
+          "source": "المغرب 04_1.mp4 · 56.280s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/08.webp",
+          "source": "المغرب 04_1.mp4 · 68.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/09.webp",
+          "source": "المغرب 04_1.mp4 · 77.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/10.webp",
+          "source": "المغرب 04_1.mp4 · 103.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/11.webp",
+          "source": "المغرب 04_1.mp4 · 117.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2025-ktv-adhan/12.webp",
+          "source": "المغرب 04_1.mp4 · 101.760s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2025-ktv-adhan/film.part00",
+        "assets/projects/2025-ktv-adhan/film.part01",
+        "assets/projects/2025-ktv-adhan/film.part02",
+        "assets/projects/2025-ktv-adhan/film.part03",
+        "assets/projects/2025-ktv-adhan/film.part04",
+        "assets/projects/2025-ktv-adhan/film.part05",
+        "assets/projects/2025-ktv-adhan/film.part06",
+        "assets/projects/2025-ktv-adhan/film.part07",
+        "assets/projects/2025-ktv-adhan/film.part08",
+        "assets/projects/2025-ktv-adhan/film.part09",
+        "assets/projects/2025-ktv-adhan/film.part10",
+        "assets/projects/2025-ktv-adhan/film.part11",
+        "assets/projects/2025-ktv-adhan/film.part12",
+        "assets/projects/2025-ktv-adhan/film.part13",
+        "assets/projects/2025-ktv-adhan/film.part14",
+        "assets/projects/2025-ktv-adhan/film.part15",
+        "assets/projects/2025-ktv-adhan/film.part16",
+        "assets/projects/2025-ktv-adhan/film.part17",
+        "assets/projects/2025-ktv-adhan/film.part18",
+        "assets/projects/2025-ktv-adhan/film.part19"
+      ]
+    },
+    {
       "year": "2023",
       "project_ar": "مع بوشعيل (٢)",
       "project_en": "Maa Bu Shail 2",
