@@ -671,8 +671,8 @@
     },
     {
       "year": "2015",
-      "project_ar": "مدن عربيه (ينبع)",
-      "project_en": "Arab Cities - Yanbu",
+      "project_ar": "مدن عربية (ينبع)",
+      "project_en": "Arab Cities (Yanbu)",
       "category": "Documentary / Docudrama",
       "type": "Documentary Film",
       "role": "Director",
@@ -682,9 +682,92 @@
       "slug": "2015-arab-cities-yanbu",
       "display_category": "Documentary / Docudrama",
       "category_ar": "وثائقي ودوكيودراما",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2015-arab-cities-yanbu/01.webp",
+      "images": [
+        {
+          "kind": "hero",
+          "path": "assets/projects/2015-arab-cities-yanbu/01.webp",
+          "source": "Yanbou.mp4 · 50.880s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/02.webp",
+          "source": "Yanbou.mp4 · 40.320s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/03.webp",
+          "source": "Yanbou.mp4 · 56.640s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/04.webp",
+          "source": "Yanbou.mp4 · 0.960s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/05.webp",
+          "source": "Yanbou.mp4 · 5.280s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/06.webp",
+          "source": "Yanbou.mp4 · 11.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/07.webp",
+          "source": "Yanbou.mp4 · 12.960s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/08.webp",
+          "source": "Yanbou.mp4 · 16.800s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/09.webp",
+          "source": "Yanbou.mp4 · 22.560s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/10.webp",
+          "source": "Yanbou.mp4 · 25.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/11.webp",
+          "source": "Yanbou.mp4 · 34.560s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2015-arab-cities-yanbu/12.webp",
+          "source": "Yanbou.mp4 · 42.720s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2015-arab-cities-yanbu/film.part00",
+        "assets/projects/2015-arab-cities-yanbu/film.part01",
+        "assets/projects/2015-arab-cities-yanbu/film.part02",
+        "assets/projects/2015-arab-cities-yanbu/film.part03",
+        "assets/projects/2015-arab-cities-yanbu/film.part04",
+        "assets/projects/2015-arab-cities-yanbu/film.part05",
+        "assets/projects/2015-arab-cities-yanbu/film.part06",
+        "assets/projects/2015-arab-cities-yanbu/film.part07",
+        "assets/projects/2015-arab-cities-yanbu/film.part08",
+        "assets/projects/2015-arab-cities-yanbu/film.part09",
+        "assets/projects/2015-arab-cities-yanbu/film.part10",
+        "assets/projects/2015-arab-cities-yanbu/film.part11",
+        "assets/projects/2015-arab-cities-yanbu/film.part12",
+        "assets/projects/2015-arab-cities-yanbu/film.part13",
+        "assets/projects/2015-arab-cities-yanbu/film.part14",
+        "assets/projects/2015-arab-cities-yanbu/film.part15",
+        "assets/projects/2015-arab-cities-yanbu/film.part16",
+        "assets/projects/2015-arab-cities-yanbu/film.part17",
+        "assets/projects/2015-arab-cities-yanbu/film.part18",
+        "assets/projects/2015-arab-cities-yanbu/film.part19"
+      ]
     },
     {
       "year": "2022",
