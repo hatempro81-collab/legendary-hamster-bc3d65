@@ -291,9 +291,9 @@
       "hero": "assets/projects/2022-hobti/frame-04.webp",
       "images": [
         {
-          "kind": "hero",
-          "path": "assets/projects/2022-hobti/hero-01.webp",
-          "source": "hobti_poster.webp"
+          "kind": "poster",
+          "path": "assets/projects/2022-hobti/poster-clean.webp",
+          "source": "hobti poster copy.webp"
         },
         {
           "kind": "frame",
@@ -1073,7 +1073,11 @@
       "category": "TVC / Advertising Campaigns",
       "type": "Advertising Campaign",
       "role": "Director / Producer",
-      "platform_client": "Central Bank of Kuwait · Kuwait Banking Association", "client_logos": ["assets/brands/cbk-approved.png","assets/brands/kba.png"],
+      "platform_client": "Central Bank of Kuwait · Kuwait Banking Association",
+      "client_logos": [
+        "assets/brands/cbk-approved.png",
+        "assets/brands/kba.png"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2022_Draya",
       "slug": "2022-draya",
@@ -1168,7 +1172,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director / Producer",
-      "platform_client": "Porsche Centre Kuwait · Behbehani Motors Company", "client_logos": ["assets/brands/porsche.webp"],
+      "platform_client": "Porsche Centre Kuwait · Behbehani Motors Company",
+      "client_logos": [
+        "assets/brands/porsche.webp"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2022-porsche-platinum-edition-kw",
       "slug": "2022-porsche-platinum-edition-kw",
@@ -1275,7 +1282,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Porsche Centre Kuwait", "client_logos": ["assets/brands/porsche.webp"],
+      "platform_client": "Porsche Centre Kuwait",
+      "client_logos": [
+        "assets/brands/porsche.webp"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2021_Porsche_Macan_KW",
       "slug": "2021-porsche-macan-kw",
@@ -1367,7 +1377,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Domino’s Pizza", "client_logos": ["assets/brands/dominos.svg"],
+      "platform_client": "Domino’s Pizza",
+      "client_logos": [
+        "assets/brands/dominos.svg"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2023_Dominos_Pizza_Ramadan",
       "slug": "2023-domino-s-pizza-ramadan",
@@ -1379,9 +1392,61 @@
           "kind": "hero",
           "path": "assets/projects/2023-domino-s-pizza-ramadan/hero-01.webp",
           "source": "screenshot_2026_07_23_at_12_35_51_pm.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-02.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 1.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-03.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 6.200s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-04.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 9.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-05.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 12.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-06.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 16.320s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-07.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 21.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-08.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 27.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-domino-s-pizza-ramadan/frame-09.webp",
+          "source": "Dominos_ad 01_final_1.mp4 · 31.520s"
         }
       ],
-      "frame_count": 1
+      "frame_count": 9,
+      "parts": [
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part00",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part01",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part02",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part03",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part04",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part05",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part06",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part07",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part08",
+        "assets/projects/2023-domino-s-pizza-ramadan/film.part09"
+      ]
     },
     {
       "year": "2021",
@@ -1390,7 +1455,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director / Producer",
-      "platform_client": "Wolf Nutrition", "client_logos": ["assets/brands/wolf.png"],
+      "platform_client": "Wolf Nutrition",
+      "client_logos": [
+        "assets/brands/wolf.png"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2021_WOLF_National_Day",
       "slug": "2021-wolf-national-day",
@@ -1458,7 +1526,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "National Bank of Kuwait", "client_logos": ["assets/brands/nbk.svg"],
+      "platform_client": "National Bank of Kuwait",
+      "client_logos": [
+        "assets/brands/nbk.svg"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2022_NBK_Family",
       "slug": "2022-nbk-family",
@@ -1501,7 +1572,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Porsche Centre Kuwait", "client_logos": ["assets/brands/porsche.webp"],
+      "platform_client": "Porsche Centre Kuwait",
+      "client_logos": [
+        "assets/brands/porsche.webp"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2022_Porsche_Womens_Day",
       "slug": "2022-porsche-women-s-day",
@@ -1603,7 +1677,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Toyota", "client_logos": ["assets/brands/toyota.svg"],
+      "platform_client": "Toyota",
+      "client_logos": [
+        "assets/brands/toyota.svg"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2023_Toyota_Womens_Day",
       "slug": "2023-toyota-women-s-day",
@@ -1709,7 +1786,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Carriage", "client_logos": ["assets/brands/carriage.webp"],
+      "platform_client": "Carriage",
+      "client_logos": [
+        "assets/brands/carriage.webp"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2018_Carriage",
       "slug": "2018-carriage",
@@ -1804,7 +1884,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director / Producer",
-      "platform_client": "Farooj Republic", "client_logos": ["assets/brands/farooj.png"],
+      "platform_client": "Farooj Republic",
+      "client_logos": [
+        "assets/brands/farooj.png"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2019_Farooj_Republic",
       "slug": "2019-farooj-republic",
@@ -1903,7 +1986,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Kia", "client_logos": ["assets/brands/kia.svg"],
+      "platform_client": "Kia",
+      "client_logos": [
+        "assets/brands/kia.svg"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2021_Kia",
       "slug": "2021-kia",
@@ -1995,7 +2081,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Sunkist", "client_logos": ["assets/brands/sunkist.svg"],
+      "platform_client": "Sunkist",
+      "client_logos": [
+        "assets/brands/sunkist.svg"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2021_Sunkist",
       "slug": "2021-sunkist",
@@ -2090,7 +2179,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Changan Kuwait", "client_logos": ["assets/brands/changan.png"],
+      "platform_client": "Changan Kuwait",
+      "client_logos": [
+        "assets/brands/changan.png"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2021_Changan",
       "slug": "2021-changan",
@@ -2184,7 +2276,10 @@
       "category": "TVC / Advertising Campaigns",
       "type": "TVC",
       "role": "Director",
-      "platform_client": "Hessah Gardens", "client_logos": ["assets/brands/hessah.jpg"],
+      "platform_client": "Hessah Gardens",
+      "client_logos": [
+        "assets/brands/hessah.jpg"
+      ],
       "prize": "",
       "folder_path": "50_TVC_Advertising_Campaigns/2022_Hessah_Gardens",
       "slug": "2022-hessah-gardens",
@@ -2438,13 +2533,145 @@
       ]
     },
     {
+      "year": "2023",
+      "project_ar": "Weyay Bank",
+      "project_en": "Weyay Bank",
+      "category": "Music Videos",
+      "type": "Music Video",
+      "role": "Producer",
+      "platform_client": "Weyay Bank",
+      "client_logos": [
+        "assets/brands/weyay-bank.svg"
+      ],
+      "prize": "",
+      "folder_path": "60_Music_Videos/2023_Weyay_Bank",
+      "slug": "2023-weyay-bank",
+      "display_category": "Music Videos",
+      "category_ar": "كليبات موسيقية",
+      "hero": "assets/projects/2023-weyay-bank/frame-09.webp",
+      "images": [
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-01.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 7.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-02.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 20.600s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-03.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 26.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-04.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 35.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-05.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 43.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-06.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 47.920s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-07.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 53.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-08.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 66.320s"
+        },
+        {
+          "kind": "hero",
+          "path": "assets/projects/2023-weyay-bank/frame-09.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 80.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-10.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 85.120s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-11.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 93.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2023-weyay-bank/frame-12.webp",
+          "source": "wayay_Full_HD_2023.mp4 · 99.000s"
+        }
+      ],
+      "frame_count": 12,
+      "parts": [
+        "assets/projects/2023-weyay-bank/film.part00",
+        "assets/projects/2023-weyay-bank/film.part01",
+        "assets/projects/2023-weyay-bank/film.part02",
+        "assets/projects/2023-weyay-bank/film.part03",
+        "assets/projects/2023-weyay-bank/film.part04",
+        "assets/projects/2023-weyay-bank/film.part05",
+        "assets/projects/2023-weyay-bank/film.part06",
+        "assets/projects/2023-weyay-bank/film.part07",
+        "assets/projects/2023-weyay-bank/film.part08",
+        "assets/projects/2023-weyay-bank/film.part09",
+        "assets/projects/2023-weyay-bank/film.part10",
+        "assets/projects/2023-weyay-bank/film.part11",
+        "assets/projects/2023-weyay-bank/film.part12",
+        "assets/projects/2023-weyay-bank/film.part13",
+        "assets/projects/2023-weyay-bank/film.part14",
+        "assets/projects/2023-weyay-bank/film.part15",
+        "assets/projects/2023-weyay-bank/film.part16",
+        "assets/projects/2023-weyay-bank/film.part17",
+        "assets/projects/2023-weyay-bank/film.part18",
+        "assets/projects/2023-weyay-bank/film.part19",
+        "assets/projects/2023-weyay-bank/film.part20",
+        "assets/projects/2023-weyay-bank/film.part21",
+        "assets/projects/2023-weyay-bank/film.part22",
+        "assets/projects/2023-weyay-bank/film.part23",
+        "assets/projects/2023-weyay-bank/film.part24",
+        "assets/projects/2023-weyay-bank/film.part25",
+        "assets/projects/2023-weyay-bank/film.part26",
+        "assets/projects/2023-weyay-bank/film.part27",
+        "assets/projects/2023-weyay-bank/film.part28",
+        "assets/projects/2023-weyay-bank/film.part29",
+        "assets/projects/2023-weyay-bank/film.part30",
+        "assets/projects/2023-weyay-bank/film.part31",
+        "assets/projects/2023-weyay-bank/film.part32",
+        "assets/projects/2023-weyay-bank/film.part33",
+        "assets/projects/2023-weyay-bank/film.part34",
+        "assets/projects/2023-weyay-bank/film.part35",
+        "assets/projects/2023-weyay-bank/film.part36",
+        "assets/projects/2023-weyay-bank/film.part37",
+        "assets/projects/2023-weyay-bank/film.part38",
+        "assets/projects/2023-weyay-bank/film.part39",
+        "assets/projects/2023-weyay-bank/film.part40",
+        "assets/projects/2023-weyay-bank/film.part41",
+        "assets/projects/2023-weyay-bank/film.part42",
+        "assets/projects/2023-weyay-bank/film.part43",
+        "assets/projects/2023-weyay-bank/film.part44",
+        "assets/projects/2023-weyay-bank/film.part45"
+      ]
+    },
+    {
       "year": "2022",
       "project_ar": "Weyay Bank",
       "project_en": "Weyay Bank",
       "category": "Music Videos",
       "type": "Music Video",
       "role": "Director / Producer",
-      "platform_client": "Weyay Bank", "client_logos": ["assets/brands/weyay-bank.svg"],
+      "platform_client": "Weyay Bank",
+      "client_logos": [
+        "assets/brands/weyay-bank.svg"
+      ],
       "prize": "",
       "folder_path": "60_Music_Videos/2022_Weyay_Bank",
       "slug": "2022-weyay-bank",
@@ -2518,7 +2745,55 @@
           "source": "screenshot_2026_07_22_at_5_29_29_pm.webp"
         }
       ],
-      "frame_count": 13
+      "frame_count": 13,
+      "parts": [
+        "assets/projects/2022-weyay-bank/film.part00",
+        "assets/projects/2022-weyay-bank/film.part01",
+        "assets/projects/2022-weyay-bank/film.part02",
+        "assets/projects/2022-weyay-bank/film.part03",
+        "assets/projects/2022-weyay-bank/film.part04",
+        "assets/projects/2022-weyay-bank/film.part05",
+        "assets/projects/2022-weyay-bank/film.part06",
+        "assets/projects/2022-weyay-bank/film.part07",
+        "assets/projects/2022-weyay-bank/film.part08",
+        "assets/projects/2022-weyay-bank/film.part09",
+        "assets/projects/2022-weyay-bank/film.part10",
+        "assets/projects/2022-weyay-bank/film.part11",
+        "assets/projects/2022-weyay-bank/film.part12",
+        "assets/projects/2022-weyay-bank/film.part13",
+        "assets/projects/2022-weyay-bank/film.part14",
+        "assets/projects/2022-weyay-bank/film.part15",
+        "assets/projects/2022-weyay-bank/film.part16",
+        "assets/projects/2022-weyay-bank/film.part17",
+        "assets/projects/2022-weyay-bank/film.part18",
+        "assets/projects/2022-weyay-bank/film.part19",
+        "assets/projects/2022-weyay-bank/film.part20",
+        "assets/projects/2022-weyay-bank/film.part21",
+        "assets/projects/2022-weyay-bank/film.part22",
+        "assets/projects/2022-weyay-bank/film.part23",
+        "assets/projects/2022-weyay-bank/film.part24",
+        "assets/projects/2022-weyay-bank/film.part25",
+        "assets/projects/2022-weyay-bank/film.part26",
+        "assets/projects/2022-weyay-bank/film.part27",
+        "assets/projects/2022-weyay-bank/film.part28",
+        "assets/projects/2022-weyay-bank/film.part29",
+        "assets/projects/2022-weyay-bank/film.part30",
+        "assets/projects/2022-weyay-bank/film.part31",
+        "assets/projects/2022-weyay-bank/film.part32",
+        "assets/projects/2022-weyay-bank/film.part33",
+        "assets/projects/2022-weyay-bank/film.part34",
+        "assets/projects/2022-weyay-bank/film.part35",
+        "assets/projects/2022-weyay-bank/film.part36",
+        "assets/projects/2022-weyay-bank/film.part37",
+        "assets/projects/2022-weyay-bank/film.part38",
+        "assets/projects/2022-weyay-bank/film.part39",
+        "assets/projects/2022-weyay-bank/film.part40",
+        "assets/projects/2022-weyay-bank/film.part41",
+        "assets/projects/2022-weyay-bank/film.part42",
+        "assets/projects/2022-weyay-bank/film.part43",
+        "assets/projects/2022-weyay-bank/film.part44",
+        "assets/projects/2022-weyay-bank/film.part45"
+      ]
     },
     {
       "year": "2017",
@@ -2527,7 +2802,10 @@
       "category": "Music Videos",
       "type": "Music Video",
       "role": "Director",
-      "platform_client": "Ooredoo", "client_logos": ["assets/brands/ooredoo.png"],
+      "platform_client": "Ooredoo",
+      "client_logos": [
+        "assets/brands/ooredoo.png"
+      ],
       "prize": "",
       "folder_path": "60_Music_Videos/2017_Ooredoo",
       "slug": "2017-ooredoo",
@@ -2640,7 +2918,10 @@
       "category": "Music Videos",
       "type": "Music Video",
       "role": "Director",
-      "platform_client": "Hardee’s", "client_logos": ["assets/brands/hardees.svg"],
+      "platform_client": "Hardee’s",
+      "client_logos": [
+        "assets/brands/hardees.svg"
+      ],
       "prize": "",
       "folder_path": "60_Music_Videos/2023_Hardees",
       "slug": "2023-hardee-s",
