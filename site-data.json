@@ -166,7 +166,37 @@
           "source": "akh-press-award-01.webp"
         }
       ],
-      "frame_count": 28
+      "frame_count": 28,
+      "parts": [
+        "assets/projects/2024-brother-akh/trailer.part00",
+        "assets/projects/2024-brother-akh/trailer.part01",
+        "assets/projects/2024-brother-akh/trailer.part02",
+        "assets/projects/2024-brother-akh/trailer.part03",
+        "assets/projects/2024-brother-akh/trailer.part04",
+        "assets/projects/2024-brother-akh/trailer.part05",
+        "assets/projects/2024-brother-akh/trailer.part06",
+        "assets/projects/2024-brother-akh/trailer.part07",
+        "assets/projects/2024-brother-akh/trailer.part08",
+        "assets/projects/2024-brother-akh/trailer.part09",
+        "assets/projects/2024-brother-akh/trailer.part10",
+        "assets/projects/2024-brother-akh/trailer.part11",
+        "assets/projects/2024-brother-akh/trailer.part12",
+        "assets/projects/2024-brother-akh/trailer.part13",
+        "assets/projects/2024-brother-akh/trailer.part14",
+        "assets/projects/2024-brother-akh/trailer.part15",
+        "assets/projects/2024-brother-akh/trailer.part16",
+        "assets/projects/2024-brother-akh/trailer.part17",
+        "assets/projects/2024-brother-akh/trailer.part18",
+        "assets/projects/2024-brother-akh/trailer.part19",
+        "assets/projects/2024-brother-akh/trailer.part20",
+        "assets/projects/2024-brother-akh/trailer.part21",
+        "assets/projects/2024-brother-akh/trailer.part22",
+        "assets/projects/2024-brother-akh/trailer.part23",
+        "assets/projects/2024-brother-akh/trailer.part24",
+        "assets/projects/2024-brother-akh/trailer.part25",
+        "assets/projects/2024-brother-akh/trailer.part26",
+        "assets/projects/2024-brother-akh/trailer.part27"
+      ]
     },
     {
       "year": "2025",
