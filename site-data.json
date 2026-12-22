@@ -1222,7 +1222,36 @@
           "source": "screenshot_2026_07_22_at_5_51_14_pm.webp"
         }
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "parts": [
+        "assets/projects/2021-porsche-macan-kw/trailer.part00",
+        "assets/projects/2021-porsche-macan-kw/trailer.part01",
+        "assets/projects/2021-porsche-macan-kw/trailer.part02",
+        "assets/projects/2021-porsche-macan-kw/trailer.part03",
+        "assets/projects/2021-porsche-macan-kw/trailer.part04",
+        "assets/projects/2021-porsche-macan-kw/trailer.part05",
+        "assets/projects/2021-porsche-macan-kw/trailer.part06",
+        "assets/projects/2021-porsche-macan-kw/trailer.part07",
+        "assets/projects/2021-porsche-macan-kw/trailer.part08",
+        "assets/projects/2021-porsche-macan-kw/trailer.part09",
+        "assets/projects/2021-porsche-macan-kw/trailer.part10",
+        "assets/projects/2021-porsche-macan-kw/trailer.part11",
+        "assets/projects/2021-porsche-macan-kw/trailer.part12",
+        "assets/projects/2021-porsche-macan-kw/trailer.part13",
+        "assets/projects/2021-porsche-macan-kw/trailer.part14",
+        "assets/projects/2021-porsche-macan-kw/trailer.part15",
+        "assets/projects/2021-porsche-macan-kw/trailer.part16",
+        "assets/projects/2021-porsche-macan-kw/trailer.part17",
+        "assets/projects/2021-porsche-macan-kw/trailer.part18",
+        "assets/projects/2021-porsche-macan-kw/trailer.part19",
+        "assets/projects/2021-porsche-macan-kw/trailer.part20",
+        "assets/projects/2021-porsche-macan-kw/trailer.part21",
+        "assets/projects/2021-porsche-macan-kw/trailer.part22",
+        "assets/projects/2021-porsche-macan-kw/trailer.part23",
+        "assets/projects/2021-porsche-macan-kw/trailer.part24",
+        "assets/projects/2021-porsche-macan-kw/trailer.part25",
+        "assets/projects/2021-porsche-macan-kw/trailer.part26"
+      ]
     },
     {
       "year": "2023",
