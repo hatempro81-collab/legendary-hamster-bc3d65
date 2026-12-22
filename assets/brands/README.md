@@ -10,7 +10,7 @@ These are public references and do not represent client sign-off.
 - Changan — https://changankuwait.com/about-us/
 - Wolf Nutrition — full square mark exported from the supplied PSD.
 - NBK — https://www.nbk.com/kuwait
-- Diraya co-branding as credited in the film — https://www.cbk.gov.kw/en and https://kba.com.kw/
+- Diraya — Central Bank of Kuwait artwork supplied by Hatem, with outer screenshot border removed. Kuwait Banking Association — https://kba.com.kw/
 - Farooj Republic — https://faroojrepublic.com/index.html
 - Sunkist corporate wordmark — https://www.sunkist.com/
 - Carriage — red square artwork supplied by Hatem.
