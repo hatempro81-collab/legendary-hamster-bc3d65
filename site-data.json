@@ -696,9 +696,68 @@
           "kind": "poster",
           "path": "assets/projects/2024-rafah/hero-poster.jpg",
           "source": "approved Rafah image"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835904.webp",
+          "source": "1835904.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835905.webp",
+          "source": "1835905.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835906.webp",
+          "source": "1835906.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835907.webp",
+          "source": "1835907.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835908.webp",
+          "source": "1835908.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835909.webp",
+          "source": "1835909.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835903.webp",
+          "source": "1835903.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2024-rafah/1835902.webp",
+          "source": "1835902.webp"
         }
       ],
-      "frame_count": 1
+      "frame_count": 9,
+      "parts": [
+        "assets/projects/2024-rafah/trailer.part00",
+        "assets/projects/2024-rafah/trailer.part01",
+        "assets/projects/2024-rafah/trailer.part02",
+        "assets/projects/2024-rafah/trailer.part03",
+        "assets/projects/2024-rafah/trailer.part04",
+        "assets/projects/2024-rafah/trailer.part05",
+        "assets/projects/2024-rafah/trailer.part06",
+        "assets/projects/2024-rafah/trailer.part07",
+        "assets/projects/2024-rafah/trailer.part08",
+        "assets/projects/2024-rafah/trailer.part09",
+        "assets/projects/2024-rafah/trailer.part10",
+        "assets/projects/2024-rafah/trailer.part11",
+        "assets/projects/2024-rafah/trailer.part12",
+        "assets/projects/2024-rafah/trailer.part13",
+        "assets/projects/2024-rafah/trailer.part14",
+        "assets/projects/2024-rafah/trailer.part15",
+        "assets/projects/2024-rafah/trailer.part16"
+      ]
     },
     {
       "year": "2017",
