@@ -2291,10 +2291,10 @@
       "slug": "2021-sallu-alaih",
       "display_category": "Music Videos",
       "category_ar": "كليبات موسيقية",
-      "hero": "assets/projects/2021-sallu-alaih/01.webp",
+      "hero": "assets/projects/2021-sallu-alaih/09.webp",
       "images": [
         {
-          "kind": "hero",
+          "kind": "frame",
           "path": "assets/projects/2021-sallu-alaih/01.webp",
           "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 171.520s"
         },
@@ -2334,7 +2334,7 @@
           "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 155.440s"
         },
         {
-          "kind": "frame",
+          "kind": "hero",
           "path": "assets/projects/2021-sallu-alaih/09.webp",
           "source": "9ALO 3ALYH_ALAFASSI_IG_1.mp4 · 179.360s"
         },
