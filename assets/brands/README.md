@@ -15,3 +15,9 @@ These are public references and do not represent client sign-off.
 - Sunkist corporate wordmark — https://www.sunkist.com/
 - Carriage — red square artwork supplied by Hatem.
 - Hessah Gardens (matches the film end card) — https://www.daleeeel.com/ar-kw/location/16236/hessah-gardens-kuwait
+
+## Music videos
+
+- Weyay Bank — https://www.weyaybank.com/ (English dark background logo)
+- Ooredoo — https://www.ooredoo.com.kw/portal/en/aboutus
+- Hardee’s — https://www.hardees.com/
