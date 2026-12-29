@@ -979,9 +979,75 @@
           "kind": "frame",
           "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-09.webp",
           "source": "a042_c049_0405b0_001_r3d_still001.webp"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-10.webp",
+          "source": "Amricany.mp4 · 8.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-11.webp",
+          "source": "Amricany.mp4 · 17.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-12.webp",
+          "source": "Amricany.mp4 · 20.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-13.webp",
+          "source": "Amricany.mp4 · 25.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-14.webp",
+          "source": "Amricany.mp4 · 32.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-15.webp",
+          "source": "Amricany.mp4 · 38.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-16.webp",
+          "source": "Amricany.mp4 · 40.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-17.webp",
+          "source": "Amricany.mp4 · 45.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2014-al-mustashfa-al-amrikani/frame-18.webp",
+          "source": "Amricany.mp4 · 56.480s"
         }
       ],
-      "frame_count": 9
+      "frame_count": 18,
+      "parts": [
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part00",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part01",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part02",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part03",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part04",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part05",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part06",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part07",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part08",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part09",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part10",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part11",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part12",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part13",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part14",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part15",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part16",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part17",
+        "assets/projects/2014-al-mustashfa-al-amrikani/trailer.part18"
+      ]
     },
     {
       "year": "2017",
