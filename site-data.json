@@ -985,20 +985,99 @@
     },
     {
       "year": "2017",
-      "project_ar": "اوفيه",
+      "project_ar": "أوفيه",
       "project_en": "Awfiyah",
       "category": "Documentary / Docudrama",
       "type": "Docudrama Film",
       "role": "Director / Producer",
-      "platform_client": "",
+      "platform_client": "KTV",
       "prize": "",
       "folder_path": "40_Documentary_Docudrama/2017_Awfiyah",
       "slug": "2017-awfiyah",
       "display_category": "Documentary / Docudrama",
       "category_ar": "وثائقي ودوكيودراما",
-      "hero": "",
-      "images": [],
-      "frame_count": 0
+      "hero": "assets/projects/2017-awfiyah/02.webp",
+      "images": [
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/01.webp",
+          "source": "Oufaya.mp4 · 0.600s"
+        },
+        {
+          "kind": "hero",
+          "path": "assets/projects/2017-awfiyah/02.webp",
+          "source": "Oufaya.mp4 · 2.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/03.webp",
+          "source": "Oufaya.mp4 · 7.440s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/04.webp",
+          "source": "Oufaya.mp4 · 10.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/05.webp",
+          "source": "Oufaya.mp4 · 14.600s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/06.webp",
+          "source": "Oufaya.mp4 · 17.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/07.webp",
+          "source": "Oufaya.mp4 · 21.600s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/08.webp",
+          "source": "Oufaya.mp4 · 22.520s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/09.webp",
+          "source": "Oufaya.mp4 · 36.200s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/10.webp",
+          "source": "Oufaya.mp4 · 38.480s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/11.webp",
+          "source": "Oufaya.mp4 · 46.000s"
+        },
+        {
+          "kind": "frame",
+          "path": "assets/projects/2017-awfiyah/12.webp",
+          "source": "Oufaya.mp4 · 55.000s"
+        }
+      ],
+      "frame_count": 12,
+      "subtitle_ar": "وفاء العامر",
+      "parts": [
+        "assets/projects/2017-awfiyah/trailer.part00",
+        "assets/projects/2017-awfiyah/trailer.part01",
+        "assets/projects/2017-awfiyah/trailer.part02",
+        "assets/projects/2017-awfiyah/trailer.part03",
+        "assets/projects/2017-awfiyah/trailer.part04",
+        "assets/projects/2017-awfiyah/trailer.part05",
+        "assets/projects/2017-awfiyah/trailer.part06",
+        "assets/projects/2017-awfiyah/trailer.part07",
+        "assets/projects/2017-awfiyah/trailer.part08",
+        "assets/projects/2017-awfiyah/trailer.part09",
+        "assets/projects/2017-awfiyah/trailer.part10",
+        "assets/projects/2017-awfiyah/trailer.part11",
+        "assets/projects/2017-awfiyah/trailer.part12",
+        "assets/projects/2017-awfiyah/trailer.part13",
+        "assets/projects/2017-awfiyah/trailer.part14"
+      ]
     },
     {
       "year": "2015",
